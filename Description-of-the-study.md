@@ -14,7 +14,10 @@ Several stages of analysis were worked out using the R language:
 - Analysis of the distribution of different chemical elements in water
 - Visualization on the map
 - Comparison with standards
+
+
 When cleaning and preparing data for analysis, several erroneous indicators in geographic coordinates were identified (there are some coordinates of water intake far beyond California, on the eastern side of the United States in the Atlantic Ocean :) )
+
 Also, the recorded pH indicators of water were checked, which have too large deviations from the standard corridor of this indicator.
 
 
