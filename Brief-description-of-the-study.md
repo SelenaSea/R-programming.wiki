@@ -9,6 +9,8 @@ Special thanks to the # California Department of Water Resources (https://data.c
 Several stages of analysis were worked out using the R language:
 - Loading and cleaning data
 - Identifying outliers
+![Снимок экрана 2025-06-04 105736](https://github.com/user-attachments/assets/7b183f11-44b3-4035-892b-8e9ace921e94)
+
 - Analysis of the distribution of different chemical elements in water
 - Visualization on the map
 - Comparison with standards
